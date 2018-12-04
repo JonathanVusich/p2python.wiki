@@ -11,3 +11,7 @@ The basic Kademlia protocol is vulnerable to a number of different attacks. Howe
 In order to counteract this malicious behavior, p2python employs a proof-of-work ID system. This means that IDs are non-trivial to generate and that they are cannot be engineered to be similar to another node ID. This prevents malicious users from being able to infiltrate a node's k-buckets, and ensures that each node will always have access to multiple peers. 
 
 These IDs are implemented as cryptographic hashes formed from node identifier data like its IP address or communication port. Because hashes are trivial to calculate by themselves, the hashes of these inputs are also required to have a certain number of leading 0s in order to be valid. In order to find a proper node ID, the node must generate many thousands of potential candidates for a node ID until that ID has the proper number of leading 0's. This increases the difficulty of brute-forcing attack IDs exponentially more difficult, while allowing honest users to generate their IDs in just a few seconds. 
+
+# Contributing
+
+This is currently a side project of mine, and is likely to take a long time. If you would like to contribute or suggest a new feature, feel free to open an issue or pull request.
